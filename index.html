@@ -6,12 +6,16 @@
 <title>Hello Doctor! — Clinic, Soi Bang Niang, Khao Lak</title>
 <meta name="description" content="Hello Doctor! clinic in Soi Bang Niang, Khao Lak. Book an appointment online. Design mock-up.">
 <link rel="icon" href="img/logo.png">
+<link rel="preload" as="image" href="img/layers/s1-scene.webp" media="(min-width: 901px)">
+<link rel="preload" as="image" href="img/layers/s1-scene-m.webp" media="(max-width: 900px)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="parallax.css">
 </head>
 <body>
-<div class="mockbar"><span data-en="Design mock-up for review — details and booking are not live yet" data-th="ตัวอย่างดีไซน์เพื่อตรวจสอบ — ข้อมูลและระบบจองยังไม่เปิดใช้งานจริง">Design mock-up for review — details and booking are not live yet</span></div>
 
-<header class="top">
+<header class="top" id="topbar">
   <div class="wrap bar">
     <a href="#home" class="brand" aria-label="Hello Doctor!"><img src="img/logo.png" alt="Hello Doctor!"></a>
     <nav id="nav">
@@ -28,29 +32,73 @@
   </div>
 </header>
 
-<main>
-<section id="home" class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow" data-en="Soi Bang Niang · Khao Lak" data-th="ซอยบางเนียง · เขาหลัก">Soi Bang Niang · Khao Lak</p>
-      <h1 data-en="Friendly, calm care for you and your family." data-th="ดูแลสุขภาพด้วยความใส่ใจ สำหรับคุณและครอบครัว">Friendly, calm care for you and your family.</h1>
-      <p class="lead" data-en="A bright, welcoming clinic in the heart of Bang Niang. See a GP without the stress — book online in a minute." data-th="คลินิกโปร่งสบายใจกลางบางเนียง พบแพทย์ทั่วไปอย่างสบายใจ จองออนไลน์ได้ในไม่กี่นาที">A bright, welcoming clinic in the heart of Bang Niang. See a GP without the stress — book online in a minute.</p>
-      <div class="cta">
-        <a href="#book" class="btn btn-coral" data-en="Book appointment" data-th="จองนัดหมาย">Book appointment</a>
-        <button class="btn btn-ghost" data-open-messenger><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-msg"/></svg><span data-en="Message us" data-th="ส่งข้อความ">Message us</span></button>
+<main id="main">
+<section id="home" class="story" aria-label="Hello Doctor!">
+  <div class="stage" id="stage">
+    <div class="loader" id="stage-loader" aria-hidden="true"><img src="img/logo.png" alt=""></div>
+
+    <div class="scene s1" data-s="0">
+      <div class="frame">
+        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s1-scene-m.webp"><img src="img/layers/s1-scene.webp" alt="Calm Andaman beach in Khao Lak in the morning" width="2400" height="1350" fetchpriority="high"></picture>
+        <div class="cover-copy">
+          <h1 class="cover-title">Hello Doctor!</h1>
+          <p class="cover-sub" data-en="Friendly, calm care for you and your family." data-th="ดูแลสุขภาพด้วยความใส่ใจ สำหรับคุณและครอบครัว">Friendly, calm care for you and your family.</p>
+          <p class="cover-loc" data-en="Soi Bang Niang, Khao Lak" data-th="ซอยบางเนียง เขาหลัก">Soi Bang Niang, Khao Lak</p>
+        </div>
+        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s1-mid-m.webp"><img src="img/layers/s1-mid.webp" alt="" width="2400" height="1350" fetchpriority="high"></picture>
+        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s1-near-m.webp"><img src="img/layers/s1-near.webp" alt="" width="2400" height="1350" fetchpriority="high"></picture>
       </div>
-      <ul class="ticks">
-        <li data-en="GP consultations" data-th="ตรวจโดยแพทย์ทั่วไป">GP consultations</li>
-        <li data-en="English &amp; Thai" data-th="ภาษาอังกฤษและไทย">English &amp; Thai</li>
-        <li data-en="Easy online booking" data-th="จองออนไลน์ง่าย">Easy online booking</li>
-      </ul>
+      <p class="chip" data-en="Design mock-up for review" data-th="ตัวอย่างดีไซน์เพื่อตรวจสอบ">Design mock-up for review</p>
     </div>
-    <div class="hero-media">
-      <img src="img/clinic-3.jpg" alt="Hello Doctor clinic reception and waiting area" fetchpriority="high">
-      <div class="float-card"><span class="dot"></span><div><b data-en="Your Health, Our Priority" data-th="สุขภาพของคุณ คือสิ่งสำคัญของเรา">Your Health, Our Priority</b><small data-en="Walk-in friendly welcome" data-th="ต้อนรับอย่างอบอุ่น">Walk-in friendly welcome</small></div></div>
+
+    <div class="scene s2" data-s="1">
+      <div class="frame">
+        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s2-scene-m.webp"><img src="img/layers/s2-scene.webp" alt="Bright clinic reception with a marble counter and white orchids" width="2400" height="1350"></picture>
+        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s2-mid-m.webp"><img src="img/layers/s2-mid.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s2-near-m.webp"><img src="img/layers/s2-near.webp" alt="" width="2400" height="1350"></picture>
+      </div>
+      <div class="copy left">
+        <h2 data-en="A welcome, not a waiting room." data-th="ความอบอุ่น ไม่ใช่แค่ห้องรอ">A welcome, not a waiting room.</h2>
+        <p data-en="Natural light, soft seating and a calm reception. Walk in and feel at ease." data-th="แสงธรรมชาติ ที่นั่งนุ่มสบาย และเคาน์เตอร์ต้อนรับที่สงบ เข้ามาแล้วรู้สึกสบายใจ">Natural light, soft seating and a calm reception. Walk in and feel at ease.</p>
+      </div>
+    </div>
+
+    <div class="scene s3" data-s="2">
+      <div class="frame">
+        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s3-scene-m.webp"><img src="img/layers/s3-scene.webp" alt="Private GP consulting room with an oak desk and glass walls" width="2400" height="1350"></picture>
+        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s3-mid-m.webp"><img src="img/layers/s3-mid.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s3-near-m.webp"><img src="img/layers/s3-near.webp" alt="" width="2400" height="1350"></picture>
+      </div>
+      <div class="copy right">
+        <h2 data-en="See a GP in a private room." data-th="พบแพทย์ในห้องตรวจส่วนตัว">See a GP in a private room.</h2>
+        <p data-en="Two glass-fronted GP rooms keep every visit comfortable and discreet. We speak English and Thai." data-th="ห้องตรวจแพทย์ทั่วไปสองห้อง เป็นส่วนตัวและสบายใจ พูดได้ทั้งภาษาไทยและอังกฤษ">Two glass-fronted GP rooms keep every visit comfortable and discreet. We speak English and Thai.</p>
+      </div>
+    </div>
+
+    <div class="scene s4" data-s="3">
+      <div class="frame">
+        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s4-scene-m.webp"><img src="img/layers/s4-scene.webp" alt="Palm-lined lane to the sea at sunset in Bang Niang" width="2400" height="1350"></picture>
+        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s4-mid-m.webp"><img src="img/layers/s4-mid.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s4-near-m.webp"><img src="img/layers/s4-near.webp" alt="" width="2400" height="1350"></picture>
+      </div>
+      <div class="copy center">
+        <h2 data-en="Book online in a minute." data-th="จองออนไลน์ได้ในไม่กี่นาที">Book online in a minute.</h2>
+        <p data-en="Pick your day and time. The clinic will confirm. Right in Bang Niang, close to the main road and resorts." data-th="เลือกวันและเวลาที่สะดวก คลินิกจะยืนยันเวลาให้ อยู่ในย่านบางเนียง ใกล้ถนนหลักและรีสอร์ท">Pick your day and time. The clinic will confirm. Right in Bang Niang, close to the main road and resorts.</p>
+        <div class="cta">
+          <a href="#book" class="btn btn-coral" data-en="Book appointment" data-th="จองนัดหมาย">Book appointment</a>
+          <a class="btn btn-glass" href="https://maps.app.goo.gl/S7LNje7LjhCsn2sd8" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-pin"/></svg><span data-en="Get directions" data-th="นำทาง">Get directions</span></a>
+        </div>
+        <ul class="ticks">
+          <li data-en="GP consultations" data-th="ตรวจโดยแพทย์ทั่วไป">GP consultations</li>
+          <li data-en="English &amp; Thai" data-th="ภาษาอังกฤษและไทย">English &amp; Thai</li>
+          <li data-en="Easy online booking" data-th="จองออนไลน์ง่าย">Easy online booking</li>
+        </ul>
+      </div>
     </div>
   </div>
+  <div class="spacer" aria-hidden="true"></div>
 </section>
+<div class="mockbar"><span data-en="Design mock-up for review — details and booking are not live yet" data-th="ตัวอย่างดีไซน์เพื่อตรวจสอบ — ข้อมูลและระบบจองยังไม่เปิดใช้งานจริง">Design mock-up for review — details and booking are not live yet</span></div>
 
 <section id="clinic" class="sec">
   <div class="wrap split">
@@ -203,6 +251,7 @@
   <symbol id="ic-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
   <symbol id="ic-steth" viewBox="0 0 24 24"><path d="M6 3v6a4 4 0 008 0V3M10 13v2a4 4 0 008 0v-1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="18" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
 </svg>
+<script src="parallax.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
