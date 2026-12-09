@@ -120,7 +120,12 @@ function render(){
     var midT='translate3d('+(mx*-10)+'px,'+(((1-u)*8 - kOut*10)*d).toFixed(2)+'%,0)';
     if(s.mid) set(s.mid,'transform',midT,L,'mid');
     if(s.near){
-      if(lite){ set(s.near,'transform',midT,L,'near'); } // near layer rides with the midground: one less moving plane
+      if(lite){
+        if(i===0&&smallMQ.matches){ // cover: keep the palm fronds tucked off the left edge, away from the title (same as before)
+          var v0=near[0].f(u,kOut,true);
+          set(s.near,'transform','translate3d('+v0[0].toFixed(2)+'%,'+v0[1].toFixed(2)+'%,0)',L,'near');
+        } else set(s.near,'transform',midT,L,'near'); // near layer rides with the midground: one less moving plane
+      }
       else { var v=near[i].f(u,kOut,mob); set(s.near,'transform','translate3d(calc('+v[0].toFixed(2)+'% + '+(mx*-22)+'px),calc('+v[1].toFixed(2)+'% + '+(my*-10)+'px),0) scale(1.12)',L,'near'); }
     }
     if(s.cover){ var c=clamp((p-.025)/.12); set(s.cover,'opacity',(1-c).toFixed(3),L,'cover'); set(s.cover,'transform','translate3d(0,'+(-c*14).toFixed(2)+'%,0)',L,'coverT'); }
