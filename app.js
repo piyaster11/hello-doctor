@@ -35,8 +35,8 @@ f.addEventListener('submit',e=>{e.preventDefault();
 $('#again').onclick=()=>{f.reset();f.hidden=false;done.hidden=true};
 // video
 const v=$('#tour'),pb=$('#playBtn');
-pb.onclick=()=>{v.preload='auto';v.play();pb.classList.add('hide')};
-v.onclick=()=>{if(v.paused){v.play();pb.classList.add('hide')}else{v.pause();pb.classList.remove('hide')}};
+pb.onclick=()=>{if(v.__load)v.__load();v.preload='auto';v.play();pb.classList.add('hide')};
+v.onclick=()=>{if(v.__load)v.__load();if(v.paused){v.play();pb.classList.add('hide')}else{v.pause();pb.classList.remove('hide')}};
 // lightbox
 const imgs=$$('.g img'),lb=$('#lb'),lbi=$('#lbi');let ci=0;
 function show(i){ci=(i+imgs.length)%imgs.length;lbi.src=imgs[ci].src;lbi.alt=imgs[ci].alt;lb.hidden=false}

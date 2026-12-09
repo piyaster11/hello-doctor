@@ -65,3 +65,30 @@ html.live .top.on-photo .lang{background:rgba(251,248,243,.8)}
 html.static .L{will-change:auto}
 @media (prefers-reduced-motion: reduce){.pin{animation:none}html{scroll-behavior:auto}}
 html.live .top.on-photo .brand img{border-radius:10px;box-shadow:0 6px 18px -8px rgba(11,58,91,.35)}
+
+/* ===== mobile performance & touch pass ===== */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/fraunces-latin-600.woff2") format("woff2")}
+.L{will-change:auto}
+.cover-copy{will-change:auto}
+html.live .wc .L,html.live .wc .cover-copy{will-change:transform}
+.scene picture>img{position:absolute;inset:0}
+
+html.live .loader{display:none}
+
+/* lite mode (phones, low-power devices): plain fills instead of blur */
+html.lite .chip{background:#fbf8f3;backdrop-filter:none;-webkit-backdrop-filter:none}
+html.lite .btn-glass{background:#fbf8f3;backdrop-filter:none;-webkit-backdrop-filter:none}
+html.lite .stage{contain:paint}
+
+@media(max-width:900px){
+ .top,.sticky{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(255,255,255,.97)}
+ html.live .top.on-photo{background:transparent}
+ .photo-stack picture{display:block}.photo-stack picture.small,.photo-stack picture:has(img.small){position:absolute;width:55%;right:-16px;bottom:0}.photo-stack picture>img.small{position:static;width:100%}.g picture{position:absolute;inset:0}.g picture>img{position:absolute;inset:0}
+ /* touch targets >= 44px */
+ .lang button{min-width:44px;min-height:44px;padding:5px 12px}
+ .brand{display:flex;align-items:center;min-height:44px}
+ .copy .cta{margin:20px 0 0}
+ .copy .cta .btn{min-height:52px}
+ .sticky .btn{min-height:48px}
+}
+html.live .stage .L,.static .stage .L{pointer-events:none}

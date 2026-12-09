@@ -5,19 +5,20 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hello Doctor! — Clinic, Soi Bang Niang, Khao Lak</title>
 <meta name="description" content="Hello Doctor! clinic in Soi Bang Niang, Khao Lak. Book an appointment online. Design mock-up.">
-<link rel="icon" href="img/logo.png">
-<link rel="preload" as="image" href="img/layers/s1-scene.webp" media="(min-width: 901px)">
-<link rel="preload" as="image" href="img/layers/s1-scene-m.webp" media="(max-width: 900px)">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+<link rel="preload" as="font" type="font/woff2" href="fonts/fraunces-latin-600.woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="img/layers/s1-scene-m.avif 1600w, img/layers/s1-scene-t.avif 2000w" imagesizes="192vh" media="(max-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" href="img/layers/s1-scene.avif" media="(min-width: 901px)" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="parallax.css">
+<noscript><style>.scene picture[data-defer]{display:none}html{scroll-behavior:auto}</style></noscript>
+<script>(function(){try{var q=location.search,r=document.documentElement;var red=/[?&]reducedMotion=1/.test(q)||matchMedia('(prefers-reduced-motion: reduce)').matches;r.classList.add(red?'static':'live');if(!red&&(matchMedia('(max-width: 900px)').matches||(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||(navigator.deviceMemory&&navigator.deviceMemory<=2)||(navigator.connection&&navigator.connection.saveData)))r.classList.add('lite');}catch(e){}})();</script>
 </head>
 <body>
 
 <header class="top" id="topbar">
   <div class="wrap bar">
-    <a href="#home" class="brand" aria-label="Hello Doctor!"><img src="img/logo.png" alt="Hello Doctor!"></a>
+    <a href="#home" class="brand" aria-label="Hello Doctor!"><img src="img/logo.webp" alt="Hello Doctor!" width="776" height="400"></a>
     <nav id="nav">
       <a href="#clinic" data-en="The clinic" data-th="คลินิก">The clinic</a>
       <a href="#services" data-en="Care" data-th="บริการ">Care</a>
@@ -35,27 +36,26 @@
 <main id="main">
 <section id="home" class="story" aria-label="Hello Doctor!">
   <div class="stage" id="stage">
-    <div class="loader" id="stage-loader" aria-hidden="true"><img src="img/logo.png" alt=""></div>
 
     <div class="scene s1" data-s="0">
       <div class="frame">
-        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s1-scene-m.webp"><img src="img/layers/s1-scene.webp" alt="Calm Andaman beach in Khao Lak in the morning" width="2400" height="1350" fetchpriority="high"></picture>
+        <picture class="L bg"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s1-scene-m.avif 1600w, img/layers/s1-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s1-scene.avif"><source media="(max-width: 900px)" srcset="img/layers/s1-scene-m.webp"><img src="img/layers/s1-scene.webp" alt="Calm Andaman beach in Khao Lak in the morning" width="2400" height="1350" fetchpriority="high"></picture>
         <div class="cover-copy">
           <h1 class="cover-title">Hello Doctor!</h1>
           <p class="cover-sub" data-en="Friendly, calm care for you and your family." data-th="ดูแลสุขภาพด้วยความใส่ใจ สำหรับคุณและครอบครัว">Friendly, calm care for you and your family.</p>
           <p class="cover-loc" data-en="Soi Bang Niang, Khao Lak" data-th="ซอยบางเนียง เขาหลัก">Soi Bang Niang, Khao Lak</p>
         </div>
-        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s1-mid-m.webp"><img src="img/layers/s1-mid.webp" alt="" width="2400" height="1350" fetchpriority="high"></picture>
-        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s1-near-m.webp"><img src="img/layers/s1-near.webp" alt="" width="2400" height="1350" fetchpriority="high"></picture>
+        <picture class="L mid"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s1-mid-m.avif 1600w, img/layers/s1-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s1-mid.avif"><source media="(max-width: 900px)" srcset="img/layers/s1-mid-m.webp"><img src="img/layers/s1-mid.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L near"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s1-near-m.avif 1600w, img/layers/s1-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s1-near.avif"><source media="(max-width: 900px)" srcset="img/layers/s1-near-m.webp"><img src="img/layers/s1-near.webp" alt="" width="2400" height="1350"></picture>
       </div>
       <p class="chip" data-en="Design mock-up for review" data-th="ตัวอย่างดีไซน์เพื่อตรวจสอบ">Design mock-up for review</p>
     </div>
 
     <div class="scene s2" data-s="1">
       <div class="frame">
-        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s2-scene-m.webp"><img src="img/layers/s2-scene.webp" alt="Bright clinic reception with a marble counter and white orchids" width="2400" height="1350"></picture>
-        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s2-mid-m.webp"><img src="img/layers/s2-mid.webp" alt="" width="2400" height="1350"></picture>
-        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s2-near-m.webp"><img src="img/layers/s2-near.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L bg" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s2-scene-m.avif 1600w, img/layers/s2-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s2-scene.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s2-scene-m.webp"><img data-src="img/layers/s2-scene.webp" alt="Bright clinic reception with a marble counter and white orchids" width="2400" height="1350"></picture><noscript><picture class="L bg"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s2-scene-m.avif 1600w, img/layers/s2-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s2-scene.avif"><source media="(max-width: 900px)" srcset="img/layers/s2-scene-m.webp"><img src="img/layers/s2-scene.webp" alt="Bright clinic reception with a marble counter and white orchids" width="2400" height="1350"></picture></noscript>
+        <picture class="L mid" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s2-mid-m.avif 1600w, img/layers/s2-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s2-mid.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s2-mid-m.webp"><img data-src="img/layers/s2-mid.webp" alt="" width="2400" height="1350"></picture><noscript><picture class="L mid"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s2-mid-m.avif 1600w, img/layers/s2-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s2-mid.avif"><source media="(max-width: 900px)" srcset="img/layers/s2-mid-m.webp"><img src="img/layers/s2-mid.webp" alt="" width="2400" height="1350"></picture></noscript>
+        <picture class="L near" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s2-near-m.avif 1600w, img/layers/s2-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s2-near.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s2-near-m.webp"><img data-src="img/layers/s2-near.webp" alt="" width="2400" height="1350"></picture><noscript><picture class="L near"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s2-near-m.avif 1600w, img/layers/s2-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s2-near.avif"><source media="(max-width: 900px)" srcset="img/layers/s2-near-m.webp"><img src="img/layers/s2-near.webp" alt="" width="2400" height="1350"></picture></noscript>
       </div>
       <div class="copy left">
         <h2 data-en="A welcome, not a waiting room." data-th="ความอบอุ่น ไม่ใช่แค่ห้องรอ">A welcome, not a waiting room.</h2>
@@ -65,9 +65,9 @@
 
     <div class="scene s3" data-s="2">
       <div class="frame">
-        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s3-scene-m.webp"><img src="img/layers/s3-scene.webp" alt="Private GP consulting room with an oak desk and glass walls" width="2400" height="1350"></picture>
-        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s3-mid-m.webp"><img src="img/layers/s3-mid.webp" alt="" width="2400" height="1350"></picture>
-        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s3-near-m.webp"><img src="img/layers/s3-near.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L bg" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s3-scene-m.avif 1600w, img/layers/s3-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s3-scene.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s3-scene-m.webp"><img data-src="img/layers/s3-scene.webp" alt="Private GP consulting room with an oak desk and glass walls" width="2400" height="1350"></picture><noscript><picture class="L bg"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s3-scene-m.avif 1600w, img/layers/s3-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s3-scene.avif"><source media="(max-width: 900px)" srcset="img/layers/s3-scene-m.webp"><img src="img/layers/s3-scene.webp" alt="Private GP consulting room with an oak desk and glass walls" width="2400" height="1350"></picture></noscript>
+        <picture class="L mid" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s3-mid-m.avif 1600w, img/layers/s3-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s3-mid.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s3-mid-m.webp"><img data-src="img/layers/s3-mid.webp" alt="" width="2400" height="1350"></picture><noscript><picture class="L mid"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s3-mid-m.avif 1600w, img/layers/s3-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s3-mid.avif"><source media="(max-width: 900px)" srcset="img/layers/s3-mid-m.webp"><img src="img/layers/s3-mid.webp" alt="" width="2400" height="1350"></picture></noscript>
+        <picture class="L near" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s3-near-m.avif 1600w, img/layers/s3-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s3-near.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s3-near-m.webp"><img data-src="img/layers/s3-near.webp" alt="" width="2400" height="1350"></picture><noscript><picture class="L near"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s3-near-m.avif 1600w, img/layers/s3-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s3-near.avif"><source media="(max-width: 900px)" srcset="img/layers/s3-near-m.webp"><img src="img/layers/s3-near.webp" alt="" width="2400" height="1350"></picture></noscript>
       </div>
       <div class="copy right">
         <h2 data-en="See a GP in a private room." data-th="พบแพทย์ในห้องตรวจส่วนตัว">See a GP in a private room.</h2>
@@ -77,9 +77,9 @@
 
     <div class="scene s4" data-s="3">
       <div class="frame">
-        <picture class="L bg"><source media="(max-width: 900px)" srcset="img/layers/s4-scene-m.webp"><img src="img/layers/s4-scene.webp" alt="Palm-lined lane to the sea at sunset in Bang Niang" width="2400" height="1350"></picture>
-        <picture class="L mid"><source media="(max-width: 900px)" srcset="img/layers/s4-mid-m.webp"><img src="img/layers/s4-mid.webp" alt="" width="2400" height="1350"></picture>
-        <picture class="L near"><source media="(max-width: 900px)" srcset="img/layers/s4-near-m.webp"><img src="img/layers/s4-near.webp" alt="" width="2400" height="1350"></picture>
+        <picture class="L bg" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s4-scene-m.avif 1600w, img/layers/s4-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s4-scene.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s4-scene-m.webp"><img data-src="img/layers/s4-scene.webp" alt="Palm-lined lane to the sea at sunset in Bang Niang" width="2400" height="1350"></picture><noscript><picture class="L bg"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s4-scene-m.avif 1600w, img/layers/s4-scene-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s4-scene.avif"><source media="(max-width: 900px)" srcset="img/layers/s4-scene-m.webp"><img src="img/layers/s4-scene.webp" alt="Palm-lined lane to the sea at sunset in Bang Niang" width="2400" height="1350"></picture></noscript>
+        <picture class="L mid" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s4-mid-m.avif 1600w, img/layers/s4-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s4-mid.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s4-mid-m.webp"><img data-src="img/layers/s4-mid.webp" alt="" width="2400" height="1350"></picture><noscript><picture class="L mid"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s4-mid-m.avif 1600w, img/layers/s4-mid-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s4-mid.avif"><source media="(max-width: 900px)" srcset="img/layers/s4-mid-m.webp"><img src="img/layers/s4-mid.webp" alt="" width="2400" height="1350"></picture></noscript>
+        <picture class="L near" data-defer><source type="image/avif" media="(max-width: 900px)" data-srcset="img/layers/s4-near-m.avif 1600w, img/layers/s4-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" data-srcset="img/layers/s4-near.avif"><source media="(max-width: 900px)" data-srcset="img/layers/s4-near-m.webp"><img data-src="img/layers/s4-near.webp" alt="" width="2400" height="1350"></picture><noscript><picture class="L near"><source type="image/avif" media="(max-width: 900px)" srcset="img/layers/s4-near-m.avif 1600w, img/layers/s4-near-t.avif 2000w" sizes="(max-width: 900px) 192vh, 108vw" ><source type="image/avif" srcset="img/layers/s4-near.avif"><source media="(max-width: 900px)" srcset="img/layers/s4-near-m.webp"><img src="img/layers/s4-near.webp" alt="" width="2400" height="1350"></picture></noscript>
       </div>
       <div class="copy center">
         <h2 data-en="Book online in a minute." data-th="จองออนไลน์ได้ในไม่กี่นาที">Book online in a minute.</h2>
@@ -103,8 +103,8 @@
 <section id="clinic" class="sec">
   <div class="wrap split">
     <div class="photo-stack">
-      <img src="img/clinic-1.jpg" alt="Reception desk with marble counter and white orchids" loading="lazy">
-      <img src="img/clinic-5.jpg" alt="Glass-fronted GP consulting rooms" loading="lazy" class="small">
+      <picture><source type="image/webp" srcset="img/clinic-1-800.webp 800w, img/clinic-1-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img src="img/clinic-1.jpg" alt="Reception desk with marble counter and white orchids" loading="lazy" width="1400" height="1050"></picture>
+      <picture><source type="image/webp" srcset="img/clinic-5-800.webp 800w, img/clinic-5-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img class="small" src="img/clinic-5.jpg" alt="Glass-fronted GP consulting rooms" loading="lazy" width="1400" height="1050"></picture>
     </div>
     <div>
       <p class="eyebrow" data-en="The clinic" data-th="คลินิกของเรา">The clinic</p>
@@ -137,14 +137,14 @@
     <div class="head"><p class="eyebrow" data-en="Gallery" data-th="ภาพบรรยากาศ">Gallery</p>
     <h2 data-en="Take a look inside" data-th="ชมบรรยากาศภายในคลินิก">Take a look inside</h2>
     <p class="sub" data-en="Illustrative mock-up renders of the clinic interior." data-th="ภาพจำลองบรรยากาศภายในคลินิก">Illustrative mock-up renders of the clinic interior.</p></div>
-    <div class="video"><video src="img/clinic.mp4" poster="img/poster.jpg" muted loop playsinline preload="none" id="tour"></video>
+    <div class="video"><video data-src="img/clinic.mp4" data-poster="img/poster.webp" muted loop playsinline preload="none" id="tour"></video><noscript><video src="img/clinic.mp4" poster="img/poster.webp" muted loop playsinline controls></video></noscript>
       <button class="play" id="playBtn" aria-label="Play walkthrough"><svg width="28" height="28" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><span data-en="Play walkthrough" data-th="เล่นวิดีโอ">Play walkthrough</span></button></div>
     <div class="grid">
-      <button class="g g1" data-i="0"><img src="img/clinic-2.jpg" alt="Reception from the entrance" loading="lazy"></button>
-      <button class="g g1" data-i="1"><img src="img/clinic-1.jpg" alt="Lounge with armchairs and marble tables" loading="lazy"></button>
-      <button class="g" data-i="2"><img src="img/clinic-3.jpg" alt="Waiting area and staircase" loading="lazy"></button>
-      <button class="g" data-i="3"><img src="img/clinic-4.jpg" alt="Wide view of the clinic" loading="lazy"></button>
-      <button class="g" data-i="4"><img src="img/clinic-5.jpg" alt="GP 1 and GP 2 rooms" loading="lazy"></button>
+      <button class="g g1" data-i="0"><picture><source type="image/webp" srcset="img/clinic-2-800.webp 800w, img/clinic-2-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img src="img/clinic-2.jpg" alt="Reception from the entrance" loading="lazy" width="1400" height="1050"></picture></button>
+      <button class="g g1" data-i="1"><picture><source type="image/webp" srcset="img/clinic-1-800.webp 800w, img/clinic-1-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img src="img/clinic-1.jpg" alt="Lounge with armchairs and marble tables" loading="lazy" width="1400" height="1050"></picture></button>
+      <button class="g" data-i="2"><picture><source type="image/webp" srcset="img/clinic-3-800.webp 800w, img/clinic-3-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img src="img/clinic-3.jpg" alt="Waiting area and staircase" loading="lazy" width="1400" height="1050"></picture></button>
+      <button class="g" data-i="3"><picture><source type="image/webp" srcset="img/clinic-4-800.webp 800w, img/clinic-4-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img src="img/clinic-4.jpg" alt="Wide view of the clinic" loading="lazy" width="1400" height="788"></picture></button>
+      <button class="g" data-i="4"><picture><source type="image/webp" srcset="img/clinic-5-800.webp 800w, img/clinic-5-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 560px"><img src="img/clinic-5.jpg" alt="GP 1 and GP 2 rooms" loading="lazy" width="1400" height="1050"></picture></button>
     </div>
   </div>
 </section>
@@ -220,7 +220,7 @@
 
 <footer>
   <div class="wrap foot">
-    <img src="img/logo.png" alt="Hello Doctor!">
+    <img src="img/logo.webp" alt="Hello Doctor!" width="776" height="400">
     <p data-en="Soi Bang Niang, Khao Lak · Design mock-up. Images are illustrative." data-th="ซอยบางเนียง เขาหลัก · ตัวอย่างดีไซน์ ภาพประกอบเป็นภาพจำลอง">Soi Bang Niang, Khao Lak · Design mock-up. Images are illustrative.</p>
   </div>
 </footer>
@@ -234,7 +234,7 @@
 <!-- messenger -->
 <button class="fab" id="fab" aria-label="Messenger" aria-expanded="false"><svg width="28" height="28" viewBox="0 0 24 24"><use href="#ic-msg-fill"/></svg></button>
 <aside class="panel" id="panel" hidden role="dialog" aria-label="Messenger">
-  <header><div class="av"><img src="img/logo.png" alt=""></div><div><b>Hello Doctor!</b><small data-en="Messenger · mock-up" data-th="Messenger · ตัวอย่าง">Messenger · mock-up</small></div><button id="closeP" aria-label="Close">×</button></header>
+  <header><div class="av"><img src="img/logo.webp" alt="" width="776" height="400"></div><div><b>Hello Doctor!</b><small data-en="Messenger · mock-up" data-th="Messenger · ตัวอย่าง">Messenger · mock-up</small></div><button id="closeP" aria-label="Close">×</button></header>
   <div class="msgs">
     <div class="bub" data-en="Hello! 👋 How can we help you today?" data-th="สวัสดีค่ะ 👋 ให้เราช่วยอะไรดีคะ">Hello! 👋 How can we help you today?</div>
     <div class="bub sys" data-en="Messenger isn't connected yet. Once the clinic's Facebook page is linked, chats will open here." data-th="ยังไม่ได้เชื่อมต่อ Messenger เมื่อเชื่อมต่อเพจ Facebook ของคลินิกแล้ว แชทจะเปิดที่นี่">Messenger isn't connected yet. Once the clinic's Facebook page is linked, chats will open here.</div>
