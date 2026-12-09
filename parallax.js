@@ -9,6 +9,7 @@ var conn=navigator.connection||{};
 var saveData=!!conn.saveData;
 var lowPower=(navigator.hardwareConcurrency&&navigator.hardwareConcurrency<=4)||(navigator.deviceMemory&&navigator.deviceMemory<=2);
 var smallMQ=window.matchMedia('(max-width: 900px)');
+var portraitMQ=window.matchMedia('(orientation: portrait) and (max-width: 900px)'); // portrait phones use the 9:16 outpainted art
 
 function clamp(v){return v<0?0:v>1?1:v}
 function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
@@ -123,7 +124,8 @@ function render(){
       if(lite){
         if(i===0&&smallMQ.matches){ // cover: keep the palm fronds tucked off the left edge, away from the title (same as before)
           var v0=near[0].f(u,kOut,true);
-          set(s.near,'transform','translate3d('+v0[0].toFixed(2)+'%,'+v0[1].toFixed(2)+'%,0)',L,'near');
+          var px0=v0[0]-(portraitMQ.matches?18:0); // portrait art: palm reaches further in, tuck it further left of the title
+          set(s.near,'transform','translate3d('+px0.toFixed(2)+'%,'+v0[1].toFixed(2)+'%,0)',L,'near');
         } else set(s.near,'transform',midT,L,'near'); // near layer rides with the midground: one less moving plane
       }
       else { var v=near[i].f(u,kOut,mob); set(s.near,'transform','translate3d(calc('+v[0].toFixed(2)+'% + '+(mx*-22)+'px),calc('+v[1].toFixed(2)+'% + '+(my*-10)+'px),0) scale(1.12)',L,'near'); }

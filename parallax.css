@@ -92,3 +92,13 @@ html.lite .stage{contain:paint}
  .sticky .btn{min-height:48px}
 }
 html.live .stage .L,.static .stage .L{pointer-events:none}
+
+/* ===== portrait phones: 9:16 outpainted scene art (Nano Banana 3), served only in portrait ===== */
+@media (orientation: portrait) and (max-width: 900px){
+ .frame{width:max(104vw,58.5vh);width:max(104vw,58.5dvh);aspect-ratio:9/16}
+ .scene.s2,.scene.s3{--fx:50%}
+}
+/* reduced-motion / no-JS portrait: same palm tuck as the live portrait cover, so the title stays clear */
+@media (orientation: portrait) and (max-width: 900px){
+ .scene.s1 .L.near{transform:translate3d(-34%,-7%,0)} /* live JS writes its own inline transform */
+}
